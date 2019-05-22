@@ -4,5 +4,4 @@ Wir, Felix Krings und Michael Mosler-Krings, entwickeln die Pius-App als reine P
 Du erreichst uns hier auf GitHub, indem Du einfach ein *Issue* mit Deinem Anliegen eröffnest.
 
 ## Welchen Daten benötigen wir von Dir?
-Die Version 1.0 der Pius-App für Android speichert keine Daten auf Servern. Alle Deine Einstellungen werden nur
-auf Deinem Gerät gespeichert.
+Die Version 1.0 der Pius-App für Android speichert alle vorgenommenen Einstellungen **ausschließlich** auf Deinem Gerät.
