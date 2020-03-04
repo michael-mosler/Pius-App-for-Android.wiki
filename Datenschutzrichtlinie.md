@@ -11,15 +11,24 @@ Zusätzlich musst Du in der App den Benutzernamen und das Kennwort für den Zugr
 **Update 21.11.2019** \
 Ab dem 01.12.2019 ist die Verwendung eines personalisierten Logins von Seiten der Schule obligatorisch. Die Daten werden Dir von der Schule zugeteilt und sind uns nicht bekannt. Unverändert werden die Login-Informationen ausschließlich auf Deinem Gerät gespeichert und von uns nicht protokolliert.
 
+**Update 28.02.2020** \
+Mit Version 3.1 der iOS App übertragen wir einen kryptographischen Hash Deiner Login Daten zu unserem Server.
+Ein solcher Wert sieht z.B. so aus 5a2de7591fa133bfa57e8026ebc113bfa97250b7. Es ist uns nicht möglich, daraus
+Deine Login-Daten zu rekonstruieren.
+
 ## Warum brauchen wir Diese Daten?
 Das Token ist eine technische Voraussetzung, um Dir überhaupt Push-Benachrichtigungen zusenden zu können. Für Oberstufenschüler benötigen wir die Kursliste, damit wir anhand der Kurse die für Dich relevanten Änderungen ermitteln können. Weil wir nicht wissen, wer Du bist, ist es uns natürlich nicht möglich, die Korrektheit Deiner Angaben zu prüfen.
 
 Die Angabe des Benutzernamens und Kennworts zum Zugriff auf den Vertretungsplan ist seitens der Schule obligatorisch.
 
+Den Hashwert Deiner Login-Daten benötigen wir, damit wir das Versenden von Push-Benachrichtigungen unterbinden
+können, sollte Dein Zugang von der Schule gesperrt werden (z.B. weil Du die Schule nach dem Abitur verlässt).
+
 ## Geben wir irgendwelche Daten weiter?
 Nein. Wir speichern keine personenbezogenen Daten von Dir und können solche Daten somit auch nicht weitergeben. DasToken und ggf. die Kursliste werden nur zum korrekten Funktionieren der App benötigt und ebenfalls nicht an Dritte weitergegeben.
 
 ## Wie kann ich mein Device-Token löschen?
-Wenn Du die App deinstalliert wird das Token ungültig. Beim nächsten Versuch, Dir eine Nachricht zuzusenden, wird dies erkannt und das Token wird auf dem Server gelöscht.
+* Wenn Du die App deinstalliert wird das Token ungültig. Beim nächsten Versuch, Dir eine Nachricht zuzusenden, wird dies erkannt und das Token wird auf dem Server gelöscht.
+* Melde Dich in den Einstellungen ab oder stelle die Klassen auf "keine".
 
-*Letzte Aktualisierung: 21.11.2019*
+*Letzte Aktualisierung: 04.04.2020*
